@@ -9,14 +9,14 @@ import { viteBundler } from '@vuepress/bundler-vite'
 
 export default defineUserConfig({
   
-  base: "/learning-2023-devops/",
+  base: "/learning-devops/",
   port: 3000,
 
   head: [
-    ["link", { rel: "icon", href: "/learning-2023-devops/favicon.ico" }],
+    ["link", { rel: "icon", href: "/learning-devops/favicon.ico" }],
     [
       "link",
-      { rel: "manifest", href: "/learning-2023-devops/manifest.webmanifest" },
+      { rel: "manifest", href: "/learning-devops/manifest.webmanifest" },
     ],
     ['meta', { name: 'theme-color', content: '#027DFD' }],
     
@@ -24,7 +24,7 @@ export default defineUserConfig({
 
   theme: defaultTheme({
         logo: 'logo_worldline.png',
-        repo: "https://github.com/gbrah/learning-2023-devops",
+        repo: "https://github.com/gbrah/learning-devops",
         repoLabel: "⭐ Contribute!",
         
 
@@ -54,7 +54,7 @@ export default defineUserConfig({
 
   plugins: [
     seoPlugin({
-      hostname: "https://worldline.github.io/gbrah/learning-2023-devops",
+      hostname: "https://gbrah.github.io/learning-devops",
     }),
   ],
 });
